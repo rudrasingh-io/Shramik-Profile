@@ -1,5 +1,7 @@
 # Shramik Profile Web App
 
+**Live Demo (Frontend):** https://2007-RPS.github.io/Shramik-Profile/ *(falls back gracefully to built-in sample data when backend API is offline)*
+
 Modern React + Vite single-page product website for the Shramik platform.
 
 ## Run Locally
